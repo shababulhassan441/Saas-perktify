@@ -23,10 +23,7 @@ export default async function LoginPage() {
         />
       </div>
 
-      {/* <div className="absolute bottom-0 w-full ">
-        <img src="/wave2.svg" alt="Parkheld-logo" className=" " />
-      </div> */}
-
+    
       <div className="md:mt-4 flex grow flex-col gap-0  md:gap-4 md:flex-row z-10">
         <div className="md:flex md:flex-1 flex-col justify-center max-md:text-center gap-2 rounded-lg  px-6 py-10 md:w-2/5 md:px-20">
           <h1

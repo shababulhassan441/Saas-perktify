@@ -3,7 +3,7 @@ import {  CardsSkeleton, LatestInvoicesSkeleton, RevenueChartSkeleton } from "@/
 import {  HRCardData, UserCardData } from "@/components/adminui/DashboardCards";
 import RevenueChart from "@/components/user/dashboard/RevenueChart";
 import LatestRegistrations from "@/components/user/dashboard/LatestRegistrations";
-// import RevenueChart from "@/components/admin/RevenueChart";
+
 
 
 

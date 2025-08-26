@@ -34,28 +34,13 @@ export default async function ProtectedLayout({ children }) {
               </div>
               <div
                 className="relative p-1 border border-gray-300 rounded-full cursor-pointer"
-                // onClick={() => setDropdown(!dropdown)}
+              
               >
                 <div className="w-10 h-10 rounded-full bg-black text-white font-semibold text-3xl flex items-center justify-center uppercase">
                   {user?.name?.charAt(0)}
                 </div>
                 <span className="bottom-2 left-9 absolute  w-3.5 h-3.5 bg-green-400 border-2 border-white dark:border-gray-800 rounded-full"></span>
-                {/* Dropdown menu */}
-                {/* {dropdown && (
-                  <div
-                    id="userDropdown"
-                    className="z-10 absolute right-0 bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700 dark:divide-gray-600"
-                    onMouseLeave={() => setDropdown(false)}
-                  >
-                    <div className="px-4 py-3 text-sm font-bold text-gray-900 dark:text-white">
-                      <div className="font-bold"> {user?.firstName}</div>
-                      <div className="font-medium text-gray-500 truncate">
-                        {user?.email}
-                      </div>
-                    </div>
-                    <LogoutBtn avatar />
-                  </div>
-                )} */}
+                
               </div>
             </div>
           </div>

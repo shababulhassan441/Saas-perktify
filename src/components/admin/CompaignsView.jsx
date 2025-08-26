@@ -138,15 +138,7 @@ const CompaignsView = ({ Compaigns = [] }) => {
           Create Compaign
         </button>
       </div>
-      {/* {Compaigns.length === 0 ? (
-        <section className="mb-4 mt-6 p-4 border rounded-xl hover:bg-light duration-200 ease-in-out bg-light">
-          <div className="flex items-center justify-center">
-            <Empty />
-          </div>
-        </section>
-      ) : (
-        <div className="space-y-4">{Compaigns.map(renderDocument)}</div>
-      )} */}
+     
       {filteredCompaigns.length === 0 ? (
         <section className="mb-4 mt-6 p-4 border rounded-xl hover:bg-light duration-200 ease-in-out bg-light">
           <div className="flex items-center justify-center">

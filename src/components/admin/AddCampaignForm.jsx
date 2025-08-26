@@ -76,41 +76,7 @@ const AddCampaignForm = () => {
           apiKey="y0b2592qlqf63lvd17wctykfvpucbvy7afml991ae8wh4l5r" // Replace with your TinyMCE API key if required
           value={formData.content}
           onEditorChange={handleEditorChange}
-        //   init={{
-        //     height: 400,
-        //     menubar: false,
-        //     plugins: [
-        //       "advlist autolink lists link image charmap print preview anchor",
-        //       "searchreplace visualblocks code fullscreen",
-        //       "insertdatetime media table paste code help wordcount",
-        //     ],
-        //     toolbar:
-        //       "undo redo | formatselect | bold italic backcolor | \
-        //       alignleft aligncenter alignright alignjustify | \
-        //       bullist numlist outdent indent | removeformat | help",
-        //     image_title: true,
-        //     automatic_uploads: true,
-        //     file_picker_types: "image",
-        //     file_picker_callback: function (cb, value, meta) {
-        //       const input = document.createElement("input");
-        //       input.setAttribute("type", "file");
-        //       input.setAttribute("accept", "image/*");
-        //       input.onchange = function () {
-        //         const file = input.files[0];
-        //         const reader = new FileReader();
-        //         reader.onload = function () {
-        //           const id = "blobid" + new Date().getTime();
-        //           const blobCache = tinymce.activeEditor.editorUpload.blobCache;
-        //           const base64 = reader.result.split(",")[1];
-        //           const blobInfo = blobCache.create(id, file, base64);
-        //           blobCache.add(blobInfo);
-        //           cb(blobInfo.blobUri(), { title: file.name });
-        //         };
-        //         reader.readAsDataURL(file);
-        //       };
-        //       input.click();
-        //     },
-        //   }}
+      
         initialValue="<p>This is the initial content of the editor.</p>"
         init={{
         height: 500,

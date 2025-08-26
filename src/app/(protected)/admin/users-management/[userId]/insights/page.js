@@ -66,9 +66,7 @@ export default async function OverviewPage({ params }) {
         </Suspense>
       </div>
       <div className="mt-6 ">
-        {/* <Suspense fallback={<RevenueChartSkeleton />}>
-          <RevenueChart />
-        </Suspense> */}
+       
         <Suspense fallback={<LatestInvoicesSkeleton />}>
           {" "}
           <AllLeads userId={params.userId} />
